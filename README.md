@@ -6,8 +6,11 @@ Note: this plugin is still under development and not yet ready for general use.
 
 ## Installation
 
+1. Install PHP dependencies: `composer install`
+2. Install JS dependencies: `npm install`
+
 ### Prerequisites 
-The plugin is tested with Roundcube version 1.6.0 and later.
+The plugin is tested with Roundcube version 1.7.7 and prior.
 
 ### Plugin installation
 Clone this repository into the `\plugins` folder of your Rouncube installation. Then add `'roundcube_structured_email'`  to the `$config['plugins']`  variable in your `\config\config.inc.php` file.
@@ -40,7 +43,6 @@ Code is available under GPL-3.0 license.
 
 ## Dependencies
 
-* [html2jsonld-php](https://github.com/audriga/html2jsonld-php) 
 * [jsonld2html-cards](https://github.com/audriga/jsonld2html-cards)
 
 ## Acknowledgements
